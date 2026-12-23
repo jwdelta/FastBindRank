@@ -3,7 +3,7 @@
 FastBindRank is a command-line distillation workflow that uses affinity predictions from high-fidelity structure-based models to train a fast surrogate ranking model for compound library preparation, iteration-based sampling, model selection, full-library rescoring, and top-hit structural diversity analysis. Sampling defaults to Bemis–Murcko scaffold-based sampling to evaluate predictive performance on compounds with scaffolds absent from training. Boltz-2 is currently used as the teacher model, given its near–free-energy perturbation (FEP) performance in protein–ligand binding affinity prediction. The framework is model-agnostic and can readily incorporate newer or more advanced teacher models as they become available.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/files/36776459/Fig.1.pdf" alt="Workflow" style="width:700px;">
+  <img src="https://github.com/user-attachments/assets/741c6463-2165-47a8-b249-6116ff0f6692" alt="Workflow" style="width:700px;">
 </p>
 
 
